@@ -1246,3 +1246,57 @@ button:focus-visible,
         font-size: 13px;
     }
 }
+
+/* Modern Skills & Interests Design */
+
+.skills-category {
+    margin-top: 35px;
+}
+
+.skills-category h3 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--medical-blue);
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-tags span {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 20px;
+    background: rgba(0, 180, 216, 0.12);
+    color: #0077a8;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.skills-tags span:hover {
+    background: #0077b6;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(0, 119, 182, 0.18);
+}
+
+@media (max-width: 600px) {
+    .skills-category h3 {
+        font-size: 18px;
+    }
+
+    .skills-tags {
+        gap: 9px;
+    }
+
+    .skills-tags span {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+}
